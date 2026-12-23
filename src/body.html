@@ -1,10 +1,14 @@
-<div id="mapw"><div id="map"></div><div id="chip" role="status"></div>
-<button class="mb" style="top:10px" id="bl" aria-label="Harita türü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 8l10 5 10-5zM2 13l10 5 10-5"/></svg></button>
-<button class="mb" style="top:66px" id="bm" aria-label="Konumuma git"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg></button>
-<svg id="cross" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-width="5"><path d="M22 0v44M0 22h44"/></g><g fill="none" stroke="#ffb000" stroke-width="2"><path d="M22 0v44M0 22h44"/><circle cx="22" cy="22" r="13"/></g></svg>
-<div id="mbar"><div id="mt"></div><div class="row" style="margin-top:8px"><button class="pri" id="ma">Nokta koy</button><button id="mu">Geri al</button><button id="mx">Kapat</button></div></div></div>
-<section id="card"><div class="top"><button id="sysb">ED50 6°</button><div id="acc"><i></i><span>GPS bekleniyor</span></div></div>
-<div class="yx"><div><small>Y (sağa)</small><b id="vy">—</b></div><div><small>X (yukarı)</small><b id="vx">—</b></div><div><small>Kot (m)</small><b id="vz">—</b></div></div><div id="alt">&nbsp;</div></section>
-<nav><button class="pri" id="n1">Nokta al</button><button id="n2">Git</button><button id="n3">Listem</button><button id="n4">Sınır</button><button id="n5">Daha</button></nav>
-<div id="sh" role="dialog" aria-modal="true"><header><button id="sx" aria-label="Geri">←</button><h1 id="st"></h1></header><div id="sb"></div></div><div id="ts" role="status"></div>
+<div id="mapw"><div id="map"></div><div id="gl" aria-hidden="true"></div>
+<div id="top"><button id="ara"></button><button id="chip"></button></div>
+<div class="mbs" style="top:calc(72px + env(safe-area-inset-top))"><button id="bl" aria-label="Harita türü"></button><button id="bg" aria-label="Koordinat ağı"></button><button id="bo" aria-label="Mesafe ve alan ölç"></button></div>
+<div class="mbs" style="bottom:26px"><button id="bm" aria-label="Konumuma git"></button></div>
+<svg id="cross" viewBox="0 0 44 44"><g fill="none" stroke="#000" stroke-width="5"><path d="M22 0v44M0 22h44"/></g><g fill="none" stroke="#fff" stroke-width="2"><path d="M22 0v44M0 22h44"/><circle cx="22" cy="22" r="13"/></g></svg></div>
+<section id="card"><div class="r" id="hd"><b class="sp" id="cn"></b><button class="ib" id="cx" aria-label="Seçimi kapat"></button></div>
+<div class="r"><button id="sysb"></button><div class="sp" id="acc">GPS bekleniyor</div></div>
+<div class="co"><div><button class="ax" id="cy" aria-label="Y değerini kopyala"><i>Y</i><b id="vy">—</b></button><button class="ax" id="cxx" aria-label="X değerini kopyala"><i>X</i><b id="vx">—</b></button></div><div class="kt"><small>Kot</small><b id="vz">—</b><small id="vk">m</small></div></div>
+<button id="o2" aria-label="İkinci sistemi kopyala"></button>
+<div id="ab"><button class="pri" id="a1"></button><button id="a2"></button><button id="a3"></button><button id="a4"></button></div></section>
+<div id="mbar"><div id="mt"></div><div class="g3" style="margin-top:12px"><button class="bt pri" id="ma">Nokta koy</button><button class="bt" id="mu">Geri al</button><button class="bt" id="mx">Bitir</button></div></div>
+<nav><button id="n0" class="on"></button><button id="n3"></button><button id="n1"></button><button id="n4"></button><button id="n5"></button></nav>
+<div id="sh" role="dialog" aria-modal="true"><div id="sc"></div><div id="sp"><header><button class="ib" id="sx" aria-label="Kapat"></button><h1 id="st"></h1></header><div id="sb"></div></div></div><div id="ts" role="status"></div>
 <input type="file" id="fi" hidden>
